@@ -447,8 +447,8 @@ body {
 }
 
 .product-card.featured {
-    border: 3px solid var(--primary-red);
-    transform: scale(1.02);
+    border: none;
+    transform: none;
 }
 
 .product-image {
