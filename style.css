@@ -1,6 +1,9 @@
 /* ========================================
    RESET & GENERAL STYLES
    ======================================== */
+@import url('https://fonts.googleapis.com/css2?family=Modak&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -15,6 +18,8 @@
     --text-light: #666;
     --bg-light: #f9f9f9;
     --white: #ffffff;
+    --display-font: 'Modak', cursive;
+    --body-font: 'Work Sans', sans-serif;
 }
 
 html {
@@ -60,8 +65,11 @@ body {
     font-size: 32px;
     color: var(--primary-red);
     font-style: italic;
-    font-weight: bold;
+    font-weight: 800;
     margin: 0;
+    font-family: var(--body-font);
+    line-height: 1.15;
+    letter-spacing: 0.5px;
 }
 
 .logo-img {
@@ -142,18 +150,20 @@ body {
     font-size: 72px;
     font-weight: 900;
     margin: 0;
-    line-height: 1.1;
+    line-height: 1.15;
     text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
-    letter-spacing: 2px;
+    letter-spacing: 0.5px;
+    font-family: var(--body-font);
 }
 
 .hero-text-overlay p {
     font-size: 64px;
     font-weight: 900;
     margin: 0;
-    line-height: 1.1;
+    line-height: 1.15;
     text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
-    letter-spacing: 2px;
+    letter-spacing: 0.5px;
+    font-family: var(--body-font);
 }
 
 .text-white {
@@ -177,8 +187,10 @@ body {
     font-size: 42px;
     color: var(--primary-red);
     margin-bottom: 30px;
-    font-weight: bold;
-    letter-spacing: 1px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    font-family: var(--body-font);
 }
 
 .home-content p {
@@ -188,6 +200,7 @@ body {
     margin: 0 auto 40px;
     line-height: 1.8;
     font-weight: 500;
+    font-family: var(--body-font);
 }
 
 .home-content .btn {
@@ -197,11 +210,13 @@ body {
     color: var(--white);
     text-decoration: none;
     border-radius: 6px;
-    font-weight: 700;
+    font-family: var(--display-font);
+    font-weight: 400;
     font-size: 16px;
     transition: all 0.3s ease;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 0.6px;
+    line-height: 1.1;
 }
 
 .home-content .btn:hover {
@@ -220,11 +235,14 @@ body {
     color: var(--white);
     text-decoration: none;
     border-radius: 5px;
-    font-weight: 600;
+    font-family: var(--display-font);
+    font-weight: 400;
     transition: all 0.3s ease;
     cursor: pointer;
     border: none;
     font-size: 16px;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
 }
 
 .btn:hover {
@@ -264,6 +282,10 @@ body {
     font-size: 40px;
     color: var(--primary-red);
     margin-bottom: 50px;
+    font-weight: 800;
+    font-family: var(--body-font);
+    line-height: 1.2;
+    letter-spacing: 0.5px;
 }
 
 .profile-content {
@@ -300,6 +322,10 @@ body {
     font-size: 28px;
     color: var(--primary-red);
     margin-bottom: 20px;
+    font-weight: 800;
+    font-family: var(--body-font);
+    line-height: 1.2;
+    letter-spacing: 0.3px;
 }
 
 .profile-text p {
@@ -308,6 +334,7 @@ body {
     line-height: 1.8;
     margin-bottom: 15px;
     text-align: justify;
+    font-family: var(--body-font);
 }
 
 .profile-image {
@@ -348,11 +375,16 @@ body {
     font-size: 20px;
     color: var(--primary-red);
     margin-bottom: 15px;
+    font-weight: 800;
+    font-family: var(--body-font);
+    line-height: 1.2;
+    letter-spacing: 0.3px;
 }
 
 .feature-item p {
     color: var(--text-light);
     font-size: 14px;
+    font-family: var(--body-font);
 }
 
 /* ========================================
@@ -447,88 +479,124 @@ body {
    CONTACT SECTION
    ======================================== */
 .contact-section {
-    padding: 60px 0;
+    padding: 80px 0 70px;
+    background:
+        radial-gradient(circle at top left, rgba(255, 215, 0, 0.18), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(220, 20, 60, 0.08), transparent 30%),
+        linear-gradient(180deg, #fffdf5 0%, #ffffff 100%);
 }
 
 .contact-content {
-    display: flex;
-    gap: 50px;
-    align-items: center;
-    margin-bottom: 60px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(320px, 1.05fr) minmax(280px, 0.95fr);
+    gap: 30px;
+    align-items: stretch;
+    margin-bottom: 36px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(220, 20, 60, 0.08);
+    border-radius: 28px;
+    box-shadow: 0 18px 45px rgba(220, 20, 60, 0.08);
+    backdrop-filter: blur(8px);
 }
 
 .contact-text {
     flex: 1;
     min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px 6px 10px 4px;
 }
 
 .contact-header-image {
-    max-width: 100%;
+    max-width: 420px;
     height: auto;
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     display: block;
 }
 
 .contact-description {
-    font-size: 16px;
+    font-size: 17px;
     color: var(--text-light);
-    line-height: 1.8;
-    margin-bottom: 30px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+    font-family: var(--body-font);
+    max-width: 560px;
 }
 
 .contact-image {
     flex: 1;
     min-width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: linear-gradient(180deg, rgba(255, 215, 0, 0.08), rgba(220, 20, 60, 0.04));
+    border-radius: 22px;
 }
 
 .contact-image img {
     width: 100%;
     height: auto;
-    border-radius: 10px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 520px;
+    border-radius: 18px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14);
 }
 
 /* Social Media */
 .social-media {
-    margin: 40px 0;
+    margin: 0 0 24px;
+    padding: 20px 22px 24px;
+    background: #fff;
+    border-radius: 22px;
+    border: 1px solid rgba(220, 20, 60, 0.08);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.05);
 }
 
 .social-media h3 {
     font-size: 20px;
     color: var(--primary-red);
-    margin-bottom: 25px;
-    font-weight: 700;
+    margin-bottom: 18px;
+    font-weight: 800;
+    font-family: var(--body-font);
+    line-height: 1.2;
+    letter-spacing: 0.3px;
 }
 
 .social-links {
-    display: flex;
-    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 82px);
+    gap: 16px;
+    justify-content: center;
     align-items: center;
 }
 
 .social-btn {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
+    width: 82px;
+    height: 82px;
+    border-radius: 18px;
     display: flex;
     align-items: center;
     justify-content: center;
     transition: all 0.3s ease;
     background-color: #f0f0f0;
+    padding: 10px;
     text-decoration: none;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    flex: 0 0 auto;
 }
 
 .social-btn img {
-    width: 60px;
-    height: 60px;
+    width: 44px;
+    height: 44px;
     object-fit: contain;
 }
 
 .social-btn:hover {
-    transform: scale(1.15) rotate(5deg);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transform: scale(1.08) translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
 }
 
 .social-btn.tiktok:hover {
@@ -545,15 +613,22 @@ body {
 
 /* Order Section */
 .order-section {
-    margin-top: 30px;
-    padding-top: 30px;
-    border-top: 2px solid var(--primary-yellow);
+    margin: 0 0 24px;
+    padding: 20px 22px 24px;
+    background: #fff;
+    border-radius: 22px;
+    border: 1px solid rgba(220, 20, 60, 0.08);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.05);
 }
 
 .order-section h3 {
     font-size: 20px;
     color: var(--primary-red);
     margin-bottom: 15px;
+    font-weight: 800;
+    font-family: var(--body-font);
+    line-height: 1.2;
+    letter-spacing: 0.3px;
 }
 
 .order-link {
@@ -563,45 +638,79 @@ body {
     text-decoration: underline;
 }
 
+.btn-order {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: var(--primary-red);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 8px;
+    font-family: var(--display-font);
+    font-weight: 400;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    box-shadow: 0 12px 24px rgba(220, 20, 60, 0.18);
+    letter-spacing: 0.6px;
+    line-height: 1.1;
+}
+
+.btn-order:hover {
+    box-shadow: 0 16px 28px rgba(220, 20, 60, 0.24);
+}
+
 /* Location Info */
 .location-info {
-    background-color: #f9f9f9;
-    padding: 60px 0;
-    margin-top: 40px;
-    border-radius: 15px;
+    background: transparent;
+    padding: 0;
+    margin-top: 8px;
+    border-radius: 28px;
 }
 
 .location-container {
-    display: flex;
-    gap: 50px;
-    align-items: flex-start;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(320px, 1fr) minmax(320px, 1fr);
+    gap: 30px;
+    align-items: stretch;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(220, 20, 60, 0.08);
+    border-radius: 28px;
+    box-shadow: 0 18px 45px rgba(220, 20, 60, 0.08);
+    backdrop-filter: blur(8px);
 }
 
 .location-map {
     flex: 1;
     min-width: 300px;
+    display: flex;
+    align-items: stretch;
 }
 
 .map-image {
     width: 100%;
     height: auto;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border-radius: 18px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
 }
 
 .location-details {
     flex: 1;
     min-width: 300px;
+    padding: 10px 6px;
 }
 
 .location-details h2 {
     font-size: 32px;
     color: var(--primary-red);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     display: flex;
     align-items: center;
     gap: 12px;
+    font-weight: 800;
+    font-family: var(--body-font);
+    line-height: 1.15;
+    letter-spacing: 0.3px;
 }
 
 .location-details h2::before {
@@ -613,16 +722,18 @@ body {
     font-size: 16px;
     color: var(--text-light);
     margin-bottom: 25px;
+    font-family: var(--body-font);
 }
 
 .address-box {
-    background-color: #fef5e7;
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 30px;
+    background: linear-gradient(180deg, #fff8e8 0%, #fffdf6 100%);
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 22px;
     display: flex;
     gap: 15px;
-    border-left: 4px solid var(--primary-red);
+    border: 1px solid rgba(220, 20, 60, 0.1);
+    border-left: 5px solid var(--primary-red);
 }
 
 .address-icon {
@@ -636,6 +747,7 @@ body {
     font-size: 15px;
     color: var(--text-dark);
     line-height: 1.6;
+    font-family: var(--body-font);
     margin: 0;
 }
 
@@ -643,6 +755,11 @@ body {
     display: flex;
     gap: 15px;
     align-items: flex-start;
+    background: #fff;
+    border-radius: 18px;
+    padding: 22px 24px;
+    border: 1px solid rgba(220, 20, 60, 0.08);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.04);
 }
 
 .hours-icon {
@@ -656,13 +773,14 @@ body {
     font-size: 16px;
     color: var(--primary-red);
     margin: 0 0 5px 0;
-    font-weight: 700;
+    font-weight: 800;
 }
 
 .hours-content p {
     font-size: 14px;
     color: var(--text-light);
     margin: 0;
+    font-family: var(--body-font);
 }
 
 .hours-time {
@@ -773,7 +891,8 @@ body {
     }
 
     .contact-content {
-        flex-direction: column;
+        grid-template-columns: 1fr;
+        padding: 22px;
     }
 
     .contact-header-image {
@@ -781,8 +900,9 @@ body {
     }
 
     .location-container {
-        flex-direction: column;
-        gap: 30px;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 22px;
     }
 
     .location-map {
@@ -804,12 +924,12 @@ body {
 
     .social-links {
         justify-content: center;
-        gap: 20px;
+        gap: 16px;
     }
 
     .social-btn {
-        width: 80px;
-        height: 80px;
+        width: 82px;
+        height: 82px;
     }
 
     .social-btn img {
@@ -930,7 +1050,8 @@ body {
     }
 
     .social-media {
-        margin: 25px 0;
+        margin: 0 0 20px;
+        padding: 18px;
     }
 
     .social-media h3 {
@@ -939,12 +1060,12 @@ body {
     }
 
     .social-links {
-        gap: 15px;
+        gap: 12px;
     }
 
     .social-btn {
-        width: 70px;
-        height: 70px;
+        width: 68px;
+        height: 68px;
     }
 
     .social-btn img {
@@ -953,8 +1074,9 @@ body {
     }
 
     .location-container {
-        flex-direction: column;
-        gap: 20px;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 18px;
     }
 
     .location-details h2 {
